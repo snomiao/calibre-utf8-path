@@ -2,8 +2,8 @@
 
 > [!IMPORTANT]
 > 本倉庫的方法只適用於 calibre ≤ 5.1。calibre 5.x 之後改用 bypy 打包，替換 backend.pyc 的方法已失效。
-> 新版 calibre 請使用 [Cirn09/calibre-do-not-translate-my-path](https://github.com/Cirn09/calibre-do-not-translate-my-path)（隨 calibre 新版本自動發佈補丁）。
-> calibre-web 不需要本補丁：在其設定中取消勾選 “Convert non-English characters in title and author while saving to disk” 即可。
+> 新版 calibre 請參考 [Cirn09/calibre-do-not-translate-my-path](https://github.com/Cirn09/calibre-do-not-translate-my-path)：目前 v3 採用外掛方案，下載其 [最新 Release](https://github.com/Cirn09/calibre-do-not-translate-my-path/releases/latest) 的外掛 ZIP，在 calibre 的「偏好設定 → 進階 → 外掛 → 從檔案載入外掛」安裝後重新啟動。v6.x／v7.x Release 是對應舊版 calibre 的舊補丁，並非目前的外掛版本。使用前請先備份書庫，並依該專案的相容性說明確認是否適用。
+> calibre-web（含 Docker 版）不需要本補丁：在其設定中取消勾選 “Convert non-English characters in title and author while saving to disk”（`config_unicode_filename`），可讓之後寫入書庫的書名／作者目錄保留非英文文字；不會自動重新命名既有書庫。另見 [calibre-web 問題答覆 #7](https://github.com/snomiao/calibre-utf8-path/issues/7#issuecomment-6578433115)。
 
 
 - 2022-12-17 最新修改方法見這裏 [改成bin/python-lib.bypy.frozen了 · Issue #2 · snomiao/calibre-utf8-path]( https://github.com/snomiao/calibre-utf8-path/issues/2 )
